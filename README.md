@@ -166,15 +166,16 @@ for this trainer. Note that the offsets for `CBasePlayer` are located on `client
 ###                client.dll                            ###
 | Offset          | Type            | Variable             |
 | --------------- | --------------- | -------------------- |
-| 0x5F4B98        | Pointer         | m_dwLocalPlayer      |
-| 0x6098F8        | Pointer         | m_dwEntityList       |
-| 0x676DE0        | DWORD           | m_dwForceJump        |
-| 0x676DF0        | DWORD           | m_dwForceAttack      |
+| 0x5F7C98        | Pointer         | m_dwLocalPlayer      |
+| 0x60C9F8        | Pointer         | m_dwEntityList       |
+| 0x679F80        | DWORD           | m_dwForceJump        |
+| 0x679F90        | DWORD           | m_dwForceAttack      |
 
 ###               engine.dll                             ###
 | Offset          | Type            | Variable             |
 | --------------- | --------------- | -------------------- |
-| 0x6DB960        | Int32           | m_iNumPlayers        |
+| 0x540534        | Float32[3]      | m_angRotation        |
+| 0x6DC960        | Int32           | m_iNumPlayers        |
 
 ## 🌐 Sources
 I used the following sources to guide me through the creation of this trainer. The
